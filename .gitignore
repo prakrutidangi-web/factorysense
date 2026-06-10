@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+data/raw/*.csv
+data/processed/
+data/reports/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.env
+.ipynb_checkpoints/*.egg-info/

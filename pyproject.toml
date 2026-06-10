@@ -1,0 +1,35 @@
+[project]
+name = "factorysense"
+version = "0.1.0"
+description = "Manufacturing data quality pipeline using Python, PySpark, SQL, Databricks-style workflows, and AWS S3-ready architecture."
+authors = [{ name = "Prakruti Dangi" }]
+requires-python = ">=3.10"
+
+dependencies = [
+    "pyspark==3.5.1",
+    "pandas==2.2.2",
+    "faker==25.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.2.2",
+    "ruff==0.5.0",
+    "mypy==1.10.0",
+]
+
+[project.scripts]
+factorysense = "factorysense.cli:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "C4"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+strict = true
